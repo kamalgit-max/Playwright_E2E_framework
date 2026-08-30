@@ -1,7 +1,5 @@
-import { test,Page } from "@playwright/test";
+import { test} from "./Fixture/fixture";
 import data from "./Data/data.json";
-import { Register } from "./Actionpage/Register";
-import { pages } from "./objectmanage/pages";
 
 
 test.beforeEach(async({page})=>{
@@ -10,10 +8,10 @@ test.beforeEach(async({page})=>{
 })
 
 data.products.forEach((product)=>{
-  test(`Add Product -${product.Name.join(",")}`,async({page})=>
+  test(`Add Product -${product.Name.join(",")}`,async({pp})=>
     {
     test.setTimeout(500000)
-    const pp = new pages(page)
+    // const pp = new pages(page)
     await pp.Register.DoRegister()
     await pp.Login.dologin()
     await pp.prodcut.addproduct(product.Name,product.QTY)
