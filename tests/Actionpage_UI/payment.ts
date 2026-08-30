@@ -1,7 +1,7 @@
 import { Page } from "@playwright/test";
-import { paymentloc } from "../Locator/paymentloc";
-import { methods } from "../utility/methods";
-import { pages } from "../objectmanage/pages";
+import { paymentloc } from "../Locator_UI/paymentloc";
+import { methods } from "../utility_UI/methods";
+import { pages } from "../objectmanage_UI/pages";
 import { Register } from "./Register";
 
 export class payment{

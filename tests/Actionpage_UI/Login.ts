@@ -1,9 +1,9 @@
 import { expect, Page } from "@playwright/test";
-import { methods } from "../utility/methods";
-import { loginloc } from "../Locator/LoginLoc";
+import { methods } from "../utility_UI/methods";
+import { loginloc } from "../Locator_UI/LoginLoc";
 import { Register } from "./Register";
 import { AssertionError } from "node:assert/strict";
-import { pages } from "../objectmanage/pages";
+import { pages } from "../objectmanage_UI/pages";
 
 export class login{
 

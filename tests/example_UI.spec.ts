@@ -1,4 +1,4 @@
-import { test} from "./Fixture/fixture";
+import { test} from "./Fixture_UI/fixture";
 import data from "./Data/data.json";
 
 

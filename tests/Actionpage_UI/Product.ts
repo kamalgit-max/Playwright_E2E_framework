@@ -1,8 +1,8 @@
 import { expect, Page } from "@playwright/test";
 import data from "../Data/data.json"
-import { ProductLoc } from "../Locator/ProductLoc";
-import { methods } from "../utility/methods";
-import { pages } from "../objectmanage/pages";
+import { ProductLoc } from "../Locator_UI/ProductLoc";
+import { methods } from "../utility_UI/methods";
+import { pages } from "../objectmanage_UI/pages";
 
 export class product{
     page:Page

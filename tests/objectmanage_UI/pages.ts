@@ -1,9 +1,9 @@
 import { Page } from "@playwright/test";
-import { Register } from "../Actionpage/Register";
-import { login } from "../Actionpage/Login";
-import { product } from "../Actionpage/Product";
-import { methods } from "../utility/methods";
-import { payment } from "../Actionpage/payment";
+import { Register } from "../Actionpage_UI/Register";
+import { login } from "../Actionpage_UI/Login";
+import { product } from "../Actionpage_UI/Product";
+import { methods } from "../utility_UI/methods";
+import { payment } from "../Actionpage_UI/payment";
 
 export class pages
 {

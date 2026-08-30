@@ -1,8 +1,8 @@
 import { expect, Page } from "@playwright/test";
-import { RegisterLoc } from "../Locator/RegisterLoc";
+import { RegisterLoc } from "../Locator_UI/RegisterLoc";
 import { faker, th } from "@faker-js/faker";
-import { methods } from "../utility/methods";
-import { pages } from "../objectmanage/pages";
+import { methods } from "../utility_UI/methods";
+import { pages } from "../objectmanage_UI/pages";
 
 
 export class Register
